@@ -27,19 +27,6 @@ $('form').card({
 });
 ```
 
-## Development
-
-To contribute, follow this steps:
-
-```bash
-$ git clone git@github.com:jessepollak/card.git
-$ cd card
-$ git submodule init
-$ git submodule update
-$ npm install
-$ npm start
-```
-
 Now, if you go to localhost:8080/example in your browser, you should see the demo page.
 
 ## Places using Card
